@@ -4,3 +4,6 @@ hf_cache/
 
 # Virtual environments
 .venv/
+
+# Others
+reference.py

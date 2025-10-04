@@ -1,0 +1,6 @@
+# Downloaded embeddings and transfromer cache
+glove.6B/
+hf_cache/
+
+# Virtual environments
+.venv/
